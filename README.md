@@ -1,2 +1,3 @@
-# super-knowledge-base-6vy2
+# Super Knowledge Base 6Vy2
+
 A repository to test GitHub automation for issue management.
